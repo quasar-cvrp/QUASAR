@@ -18,8 +18,7 @@ Routing Problems (CVRP):
 ## Requirements
 
 - Python 3.9+ with `numpy` and `scipy` (`pip install -r requirements.txt`).
-- A C++17 compiler with OpenMP support. On macOS, OpenMP requires `libomp`
-  (`brew install libomp`); the Makefile picks it up when invoked as `make CXX=clang++`.
+- A C++17 compiler with OpenMP support. 
 - CMake 3.22+ and git (for FILO2).
 - Optional, for the classical TSP baselines: `curl` and a C compiler (LKH-3, Concorde).
 
